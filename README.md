@@ -8,13 +8,13 @@
 
 ## 📸 Features
 
-- 🛍️ **Shop Page** — Browse 8 curated student stationery products in a responsive grid
-- 🛒 **Cart Page** — View added items, quantities, subtotal, shipping, and order total
-- ➕ **Add to Cart** — Adds items instantly; increments quantity if already in cart
-- ✕ **Remove from Cart** — Removes individual items with one click
-- 🚚 **Free Shipping Banner** — Automatically applied above ₹500; upsell nudge shown below
-- 🔢 **Live Cart Badge** — Navbar counter updates in real time
-- 🎨 **Pastel UI** — Soft per-card color tints, teal accents, Nunito typeface, gentle shadows
+-  **Shop Page** — Browse 8 curated student stationery products in a responsive grid
+-  **Cart Page** — View added items, quantities, subtotal, shipping, and order total
+-  **Add to Cart** — Adds items instantly; increments quantity if already in cart
+-  **Remove from Cart** — Removes individual items with one click
+-  **Free Shipping Banner** — Automatically applied above ₹500; upsell nudge shown below
+-  **Live Cart Badge** — Navbar counter updates in real time
+-  **Pastel UI** — Soft per-card color tints, teal accents, Nunito typeface, gentle shadows
 
 ---
 
